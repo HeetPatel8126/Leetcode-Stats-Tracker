@@ -15,7 +15,7 @@
 | Metric | Value |
 |--------|-------|
 | **Username** | [HeetPatel8126](https://leetcode.com/HeetPatel8126/) |
-| **Ranking** | #1,058,784 |
+| **Ranking** | #1,059,277 |
 | **Total Solved** | **170** / 4,129 |
 | **Acceptance Rate** | **83.8%** |
 
@@ -70,7 +70,7 @@
 
 <p align="center">
   <i>Auto-updated daily via GitHub Actions</i><br>
-  <sub>Last updated: 2026-12-03 23:10:58 UTC</sub>
+  <sub>Last updated: 2026-12-04 12:24:48 UTC</sub>
 </p>
 
 ![footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer)
