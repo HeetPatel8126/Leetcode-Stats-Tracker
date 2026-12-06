@@ -15,17 +15,17 @@
 | Metric | Value |
 |--------|-------|
 | **Username** | [HeetPatel8126](https://leetcode.com/HeetPatel8126/) |
-| **Ranking** | #1,059,277 |
-| **Total Solved** | **170** / 4,129 |
+| **Ranking** | #1,059,757 |
+| **Total Solved** | **170** / 4,137 |
 | **Acceptance Rate** | **83.8%** |
 
 ## Problem Solving Progress
 
 | Difficulty | Solved | Progress |
 |------------|--------|----------|
-| 🟢 Easy | 58 | `█░░░░░░░░░░░░░░░░░░░` 58/978 (5.9%) |
-| 🟡 Medium | 80 | `░░░░░░░░░░░░░░░░░░░░` 80/2,155 (3.7%) |
-| 🔴 Hard | 32 | `░░░░░░░░░░░░░░░░░░░░` 32/996 (3.2%) |
+| 🟢 Easy | 58 | `█░░░░░░░░░░░░░░░░░░░` 58/979 (5.9%) |
+| 🟡 Medium | 80 | `░░░░░░░░░░░░░░░░░░░░` 80/2,160 (3.7%) |
+| 🔴 Hard | 32 | `░░░░░░░░░░░░░░░░░░░░` 32/998 (3.2%) |
 
 ## Activity & Streaks
 
@@ -70,7 +70,7 @@
 
 <p align="center">
   <i>Auto-updated daily via GitHub Actions</i><br>
-  <sub>Last updated: 2026-12-05 05:35:10 UTC</sub>
+  <sub>Last updated: 2026-12-06 05:15:40 UTC</sub>
 </p>
 
 ![footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer)
