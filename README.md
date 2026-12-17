@@ -32,7 +32,7 @@
 | Metric | Value |
 |--------|-------|
 | **Current Streak** | **88** days |
-| **Total Active Days** | **124** |
+| **Total Active Days** | **123** |
 
 ## Contest Statistics
 
@@ -70,7 +70,7 @@
 
 <p align="center">
   <i>Auto-updated daily via GitHub Actions</i><br>
-  <sub>Last updated: 2026-12-16 10:45:47 UTC</sub>
+  <sub>Last updated: 2026-12-17 04:12:22 UTC</sub>
 </p>
 
 ![footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer)
