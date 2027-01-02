@@ -4,8 +4,8 @@
   <a href="https://leetcode.com/HeetPatel8126/">
     <img src="https://img.shields.io/badge/LeetCode-HeetPatel8126-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode Profile"/>
   </a>
-  <img src="https://img.shields.io/badge/Solved-170_Problems-00b8a3?style=for-the-badge" alt="Problems Solved"/>
-  <img src="https://img.shields.io/badge/Acceptance-83.8%25-2d9bf0?style=for-the-badge" alt="Acceptance Rate"/>
+  <img src="https://img.shields.io/badge/Solved-171_Problems-00b8a3?style=for-the-badge" alt="Problems Solved"/>
+  <img src="https://img.shields.io/badge/Acceptance-83.1%25-2d9bf0?style=for-the-badge" alt="Acceptance Rate"/>
 </p>
 
 ---
@@ -15,15 +15,15 @@
 | Metric | Value |
 |--------|-------|
 | **Username** | [HeetPatel8126](https://leetcode.com/HeetPatel8126/) |
-| **Ranking** | #1,072,601 |
-| **Total Solved** | **170** / 4,157 |
-| **Acceptance Rate** | **83.8%** |
+| **Ranking** | #1,066,512 |
+| **Total Solved** | **171** / 4,157 |
+| **Acceptance Rate** | **83.1%** |
 
 ## Problem Solving Progress
 
 | Difficulty | Solved | Progress |
 |------------|--------|----------|
-| 🟢 Easy | 58 | `█░░░░░░░░░░░░░░░░░░░` 58/983 (5.9%) |
+| 🟢 Easy | 59 | `█░░░░░░░░░░░░░░░░░░░` 59/983 (6.0%) |
 | 🟡 Medium | 80 | `░░░░░░░░░░░░░░░░░░░░` 80/2,168 (3.7%) |
 | 🔴 Hard | 32 | `░░░░░░░░░░░░░░░░░░░░` 32/1,006 (3.2%) |
 
@@ -32,7 +32,7 @@
 | Metric | Value |
 |--------|-------|
 | **Current Streak** | **88** days |
-| **Total Active Days** | **119** |
+| **Total Active Days** | **120** |
 
 ## Contest Statistics
 
@@ -46,11 +46,11 @@
 
 | # | Problem | Language | Date |
 |---|---------|----------|------|
-| 1 | [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) | Python | Sep 21, 2026 |
-| 2 | [Find Peak Element](https://leetcode.com/problems/find-peak-element/) | Python | Sep 21, 2026 |
-| 3 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Python | Sep 21, 2026 |
-| 4 | [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | Python | Sep 21, 2026 |
-| 5 | [Reverse Degree of a String](https://leetcode.com/problems/reverse-degree-of-a-string/) | Python | Sep 21, 2026 |
+| 1 | [First Bad Version](https://leetcode.com/problems/first-bad-version/) | Python | Jan 01, 2027 |
+| 2 | [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) | Python | Sep 21, 2026 |
+| 3 | [Find Peak Element](https://leetcode.com/problems/find-peak-element/) | Python | Sep 21, 2026 |
+| 4 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Python | Sep 21, 2026 |
+| 5 | [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | Python | Sep 21, 2026 |
 
 ## Badges
 
@@ -70,7 +70,7 @@
 
 <p align="center">
   <i>Auto-updated daily via GitHub Actions</i><br>
-  <sub>Last updated: 2027-01-01 04:54:52 UTC</sub>
+  <sub>Last updated: 2027-01-02 04:26:54 UTC</sub>
 </p>
 
 ![footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer)
